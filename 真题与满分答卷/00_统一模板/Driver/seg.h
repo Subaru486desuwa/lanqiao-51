@@ -29,6 +29,8 @@
 #define SEG_U     29   /* U    */
 #define SEG_u     30   /* u    */
 #define SEG_y     31   /* y    */
+#define SEG_TOP   32   /* ‾（只亮 a 段） */
+#define SEG_BOT   33   /* _（只亮 d 段） */
 
 /* wela: 0~7 位置（左→右）；dula: 字符编号；point: 1 = 点亮小数点 */
 void Seg_Disp(unsigned char wela, unsigned char dula, bit point);

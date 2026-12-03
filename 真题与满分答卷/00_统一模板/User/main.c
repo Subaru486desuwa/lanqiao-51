@@ -95,7 +95,11 @@ void Key_Proc(void)
 		if (Key_Press_Time >= 1000)
 			Param = 30;                          /* 长按：恢复默认 */
 		else
+		{
+			ES = 0;                              /* 串口中断不清 TI，发送期间关掉，由 putchar 查询 TI */
 			printf("Param=%bu\r\n", Param);      /* 短按：串口打印 */
+			ES = 1;
+		}
 	}
 }
 
