@@ -63,3 +63,6 @@ test_project_02/
 Thumbs.db
 .DS_Store
 desktop.ini
+
+# ===== Python 缓存（编译检查脚本） =====
+__pycache__/
