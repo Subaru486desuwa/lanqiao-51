@@ -61,3 +61,7 @@
 - **芯片**：STC IAP15F2K61S2（8051 内核）
 - **开发板**：蓝桥杯竞赛开发板
 - **IDE**：Keil uVision4/5（C51）
+
+## License
+
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE-MITNC) · `LicenseRef-MITNC-1.0` applies only to original contributions authored by Subaru486desuwa. It is a source-available custom license, not the OSI MIT License. Upstream code, other contributors' work, third-party material, and datasets keep their own terms; previously granted MIT permissions remain in effect. See [license scope](LICENSE-SCOPE.md).
